@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Importância da Higiene</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#0f172a,#111827,#000);
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    background:#00b894;
+    padding:25px;
+    text-align:center;
+}
+
+header h1{
+    font-size:34px;
+}
+
+.container{
+    width:95%;
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+section{
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#00ffcc;
+    margin-bottom:10px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+ul{
+    margin-left:20px;
+    line-height:2;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.rgb{
+    background:linear-gradient(
+    90deg,
+    red,
+    orange,
+    yellow,
+    lime,
+    cyan,
+    blue,
+    violet,
+    red);
+    background-size:400%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:rgb 6s linear infinite;
+}
+
+@keyframes rgb{
+0%{background-position:0%;}
+100%{background-position:400%;}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🧼 A Importância da Higiene 🧼</h1>
+</header>
+
+<div class="container">
+
+<section>
+<h2>O que é higiene?</h2>
+<p>
+A higiene é o conjunto de hábitos que ajudam a manter nosso corpo, roupas,
+alimentos e ambientes limpos. Esses cuidados são essenciais para proteger
+a saúde e melhorar nossa qualidade de vida.
+</p>
+</section>
+
+<section>
+<h2>Por que a higiene é importante?</h2>
+<p>
+Ter uma boa higiene reduz a transmissão de doenças, elimina germes,
+previne infecções e melhora o bem-estar físico e mental.
+Além disso, pessoas que cuidam da higiene demonstram respeito por si mesmas
+e pelas outras pessoas.
+</p>
+</section>
+
+<section>
+<h2>Benefícios da higiene</h2>
+<ul>
+<li>✔ Previne doenças.</li>
+<li>✔ Evita bactérias e vírus.</li>
+<li>✔ Mantém o corpo saudável.</li>
+<li>✔ Melhora a autoestima.</li>
+<li>✔ Deixa um bom cheiro.</li>
+<li>✔ Evita mau hálito.</li>
+<li>✔ Ajuda na convivência social.</li>
+<li>✔ Reduz riscos de infecções.</li>
+<li>✔ Mantém a pele saudável.</li>
+<li>✔ Aumenta a qualidade de vida.</li>
+</ul>
+</section>
+
+<section>
+<h2>Hábitos de higiene</h2>
+<ul>
+<li>🛁 Tomar banho todos os dias.</li>
+<li>🪥 Escovar os dentes após as refeições.</li>
+<li>🧼 Lavar as mãos frequentemente.</li>
+<li>👕 Usar roupas limpas.</li>
+<li>💅 Cortar as unhas regularmente.</li>
+<li>🍎 Lavar frutas e verduras.</li>
+<li>🏠 Manter a casa limpa.</li>
+<li>💧 Beber água potável.</li>
+</ul>
+</section>
+
+<section>
+<h2>Conclusão</h2>
+<p>
+A higiene é um dos cuidados mais importantes para viver com saúde.
+Pequenas atitudes feitas todos os dias fazem uma grande diferença,
+protegendo você, sua família e toda a comunidade.
+Cuidar da higiene é cuidar da vida.
+</p>
+</section>
+
+</div>
+
+<footer>
+<span class="rgb">Desenvolvido por Wesley</span>
+</footer>
+
+</body>
+</html>
